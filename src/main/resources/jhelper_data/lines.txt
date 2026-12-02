@@ -1,0 +1,26 @@
+# формат: ситуация | лицо | реплика
+# лица: neutral, angry, surprised, one_eye, zigzag, eye_mouth
+# ситуации: ok, ok_slow, ok_weak, refuse, confused, tantrum, starving, ate, no_food, took, full, need_sample, no_mob, gather_done
+ok | neutral | Ладно.
+ok | zigzag | Хе-хе, уже иду.
+ok | surprised | О! Сейчас сделаю.
+ok_slow | neutral | Хорошо... только я не очень быстро.
+ok_slow | one_eye | Иду... что-то тяжело.
+ok_weak | one_eye | Ладно... но много не принесу.
+ok_weak | eye_mouth | Я голодный... сделаю, сколько смогу.
+refuse | angry | Не буду. Я голодный.
+refuse | eye_mouth | Сначала дай поесть!
+confused | one_eye | Не понял...
+confused | surprised | Чего?
+tantrum | angry | Не хочу! Хватит просить!
+tantrum | zigzag | Ааа! Отстань!
+starving | eye_mouth | ...
+ate | zigzag | Вкусно!
+ate | neutral | Спасибо.
+no_food | one_eye | У меня нет еды...
+no_food | eye_mouth | Дай что-нибудь поесть!
+took | neutral | Взял.
+full | one_eye | Некуда класть...
+need_sample | one_eye | Что добывать? Положи образец в окошко.
+no_mob | one_eye | Никого не вижу...
+gather_done | zigzag | Всё, что нашёл, собрал.
